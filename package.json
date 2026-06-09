@@ -1,0 +1,26 @@
+{
+  "name": "ledger-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3458",
+    "build": "next build",
+    "build:static": "rm -rf app/api && NEXT_PUBLIC_STATIC=1 next build && touch out/.nojekyll && git checkout app/api 2>/dev/null || true",
+    "start": "next start -p 3458",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.2.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.0"
+  }
+}

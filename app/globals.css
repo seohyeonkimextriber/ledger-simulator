@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif; }
+body { background: #0b0f17; color: #e6edf3; }
+
+.party-customer { color: #60a5fa; }
+.party-channel { color: #c084fc; }
+.party-platform { color: #34d399; }
+.party-supplier { color: #fb923c; }
+
+.cell-pos { color: #34d399; }
+.cell-neg { color: #f87171; }
+.cell-zero { color: #475569; }
+
+.violation { background: rgba(248, 113, 113, 0.15); border-left: 3px solid #f87171; }
+.ok-row { background: rgba(52, 211, 153, 0.05); }
